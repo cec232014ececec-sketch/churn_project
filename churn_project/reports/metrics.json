@@ -1,0 +1,21 @@
+{
+  "best_model": "logistic_regression",
+  "threshold": 0.4621,
+  "test_roc_auc": 0.807,
+  "test_pr_auc": 0.5882,
+  "test_f1": 0.5878,
+  "cv_roc_auc": {
+    "logistic_regression": [
+      0.8097,
+      0.011
+    ],
+    "random_forest": [
+      0.7953,
+      0.0125
+    ],
+    "gradient_boosting": [
+      0.8001,
+      0.0141
+    ]
+  }
+}
