@@ -61,9 +61,7 @@ Customer-Churn-Prediction/
 │
 └── README.md
 ```
-
 ## 7. Conclusion
-
 This project demonstrates the use of Machine Learning for customer churn prediction and customer retention analysis. By identifying customers who are likely to leave a service, businesses can take proactive steps to improve customer satisfaction, strengthen customer relationships, and reduce churn.
 **Domain:** Machine Learning | Data Science  
 **Best Performing Model:** Logistic Regression
